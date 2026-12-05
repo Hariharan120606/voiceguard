@@ -1,4 +1,3 @@
-# yubi-challenge
 # VoiceGuard — AI Voice Agent Safety & Invariant Verification
 
 Deterministic event-stream normalizer and policy invariant verifier for lending and collections voice agents operating at 100,000+ daily calls scale.
